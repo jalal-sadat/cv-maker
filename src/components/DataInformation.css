@@ -1,0 +1,130 @@
+.information-container{
+    background-color: #ffffff15;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+}
+
+.information-container  .personal-information, 
+.information-container .contact,
+.information-container .profile,
+.information-container .skill-section,
+.information-container .hobbiesSection,
+.information-container .languageSection,
+.information-container .workExperince,
+.information-container .educations-section{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 350px;
+    gap: 10px;
+    margin-bottom: 1rem;
+    background-color: rgba(240, 248, 255, 0.389);
+    border-radius: 5px;
+    padding: 2rem;
+    margin: 1rem auto;
+}
+
+.information-container  h2{
+    color: gray;
+    text-align: center;
+    padding-bottom: 10px;
+}
+
+.personal-information input,
+.contact input,
+.skill-section input,
+.hobbiesSection input,
+.languageSection input,
+.workExperince input,
+.educations-section input{
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    outline: none;
+    border: 2px solid gray;
+    border-radius: 5px;
+}
+
+.profile textarea{
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    outline: none;
+    border: solid 2px gray;
+    border-radius: 5px;
+    resize: none;
+    height: 150px;
+}
+
+.skill-section .skill-list,
+.languageSection .lang-list,
+.hobbiesSection .hobbies-list{
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+
+.btn-style{
+    padding: 0.5rem;
+    background-color: #d90b0be1;
+    border-radius: 5px;
+    border: 2px solid gray;
+    color: white;
+    cursor: pointer;
+}
+
+.add-btn{
+    background-color: #0a9400d3;
+    padding: 0.5rem;
+    border-radius: 5px;
+    border: 2px solid gray;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+
+
+.wrap-position-x{
+    display: flex;
+    justify-content: space-between;
+}
+
+.style{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.start-and-end-date{
+    display: flex;
+    justify-content: space-between;
+}
+
+.start-and-end-date input{
+    width: 140px;
+    
+}
+
+.style textarea{
+    padding: 0.5rem 1rem;
+    font-weight: 600;
+    outline: none;
+    border: solid 2px gray;
+    border-radius: 5px;
+    resize: none;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+
+.padding-style{
+
+    padding-bottom: 20px;
+}

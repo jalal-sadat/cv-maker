@@ -1,0 +1,103 @@
+.container{
+    display: grid;
+    grid-template-columns:minmax(20px, 35%) 1fr;
+    width: 100%;
+    max-width: 794px;
+    min-height: 100vh;
+    margin: 0 auto;
+}
+.container p{
+    font-size:clamp(8px, 1.42vw, 16px) ;
+}
+.container .left{
+    color: #fff;
+    padding-top: clamp(17px, 3.56vw, 40px);
+    width: 100%;
+}
+
+.left h2{
+  font-size: clamp(10px,2.13vw ,24px);
+}
+
+.image-name{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(6px, 1.33vw, 15px);
+    line-height: 1.3;
+}
+.image-name .info-field h2{
+    font-size: clamp(10px, 2vw, 28px);
+}
+.image-name .info-field p{
+    color: #fff;
+    text-align: center;
+    font-size: clamp(8px, 1.42vw, 16px);
+}
+
+img{
+    width: clamp(70px, 12.46vw, 140px);
+    height:clamp(90px, 12.46vw, 140px);;
+    border-radius: 50%;
+    border: 2px solid #fff;
+}
+
+.left .personal-information{
+    padding: clamp(17px, 4.27vw, 48px) 
+    clamp(8px, 2.13vw, 24px);
+}
+
+
+.left .personal-information p{
+    padding-top: clamp(3px, 0.8vw, 10px);
+    color: #ffffffca;
+}
+
+
+.left .skills,  .hobbies{
+    padding: 0 clamp(8px, 2.13vw, 24px);
+}
+
+.left .languages{
+    padding: clamp(17px, 4.27vw, 48px) 
+    clamp(8px, 2.13vw, 24px);
+}
+.skills ul, .languages ul, .hobbies ul{
+    padding-left: clamp(12px, 1.33vw, 15px);
+    padding-top: clamp(3px, 0.89vw, 10px);
+}
+
+.skills ul li, .languages ul li, .hobbies ul li{
+    list-style-type: circle;
+    line-height: 1.6;
+    font-size:  clamp(10px, 1.42vw, 16px);
+}
+
+.container .right{
+    color: #000;
+    padding:  clamp(16px, 3.65vw, 41px) clamp(11px, 2.49px, 28px);
+    text-align: justify;
+    line-height: 1.6;
+}
+.right h2{
+    font-size: clamp(10px, 2.13vw ,24px);
+}
+.right .work-experince, .right .educations{
+    padding-top: clamp(12px, 3vw, 32px);
+    display: flex;
+    flex-direction: column;
+    gap: clamp(7px, 1.78vw, 20px);
+}
+
+#position{
+    font-weight: 900;
+    font-size: clamp(8px , 1.52vw, 17px);
+}
+
+.right .work-experince .work-year,
+ .university-year{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 3px;
+}
+

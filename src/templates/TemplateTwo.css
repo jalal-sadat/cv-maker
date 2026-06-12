@@ -1,0 +1,72 @@
+
+.template-two-container{
+    width: 100%;
+    max-width: 794px;
+    margin: 0 auto;
+    color: #fff;
+}
+.template-two-container p{
+    font-size: clamp(10px, 1.42vw, 16px);
+}
+.template-two-container h2{
+    font-size: clamp(10px, 2.13vw ,24px);
+
+}
+.template-two-container h3{
+    font-size:  clamp(12px , 1.52vw, 18px);
+}
+.template-two-container ul li{
+    font-size: clamp(10px, 1.42vw, 16px);
+}
+
+.template-two-container .top-content{
+    padding: clamp(10px,2.13vw ,24px) clamp(17px, 3.56vw, 40px);
+    line-height: 1.5;
+    display: flex;
+    gap:  clamp(10px,2.13vw ,24px);
+    align-items: center;
+}
+
+
+.template-two-container .bottom-content{
+    padding: 0 clamp(17px, 4.27vw, 48px);
+    min-height: 100vh;
+}
+.bottom-content .profile,
+.bottom-content .work-experince {
+    padding-top: clamp(10px,2.13vw ,24px);
+}
+
+
+.template-two-container h3{
+    text-align: center;
+    margin-bottom:clamp(3px, 0.8vw, 8px);
+}
+
+p{
+    text-align: justify;
+    line-height: 1.3;
+}
+
+.work-container,
+.eductaion-container{
+    display: grid;
+    grid-template-columns: minmax(90px, 15%) 1fr;
+    gap: clamp(12px, 3vw, 32px);
+    padding-bottom: clamp(10px,2.13vw ,24px);
+}
+
+
+.title{
+    font-weight: 900;
+    font-size: clamp(8px , 1.52vw, 17px);
+}
+
+.skill .list-style,
+.language .list-style,
+.hobby .list-style{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: clamp(3px, 0.89vw, 10px);
+    padding-left: clamp(8px , 1.52vw, 17px);
+}

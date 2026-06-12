@@ -1,0 +1,80 @@
+.template-three-container {
+    width: 100%;
+    max-width: 794px;
+    margin: 0 auto;
+}
+
+.template-three-container h1{
+    font-size: clamp(10px,2.13vw ,24px);
+}
+.template-three-container h2{
+  font-size: clamp(10px,2.13vw ,24px);
+
+}
+.template-three-container p{
+   font-size:clamp(8px, 1.42vw, 16px) ;
+}
+.template-three-container ul li{
+    font-size:  clamp(10px, 1.42vw, 16px);
+
+}
+
+.template-three-container .top{
+    
+    color: #fff;
+    text-align: center;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: clamp(12px, 3vw, 32px);
+    gap:clamp(7px, 1.78vw, 20px);
+
+
+}
+
+.top #style-border{
+    justify-self: center;
+}
+
+.top #position-style{
+    text-align: center;
+    color: #e98f09;
+    letter-spacing: 1px;
+    margin-top: 5px;
+
+}
+
+.template-three-container .bottom{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: clamp(8px, 1.42vw, 16px)  clamp(12px, 3vw, 32px);
+    gap: clamp(70px, 12.46vw, 140px);;
+    background-color: white;
+}
+
+.skill .skill-style,
+.languages-section .lang-style,
+.hobbey-section .hobby-style{
+    padding-left:  clamp(7px, 1.78vw, 20px);
+}
+
+.h2-titles{
+    padding:clamp(8px, 1.42vw, 16px)  0;
+}
+
+.container-style{
+    padding-bottom: clamp(8px, 1.42vw, 16px) ;
+}
+
+.subtitle{
+    font-weight: 900;
+}
+
+.date-style{
+    color: #e98f09;
+}
+
+.description-style{
+    padding-top: clamp(3px, 0.89vw, 10px);;
+}

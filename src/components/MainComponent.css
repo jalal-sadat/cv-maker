@@ -1,0 +1,157 @@
+.two-part {
+  display: grid;
+  grid-template-columns: 480px 2fr;
+  height: 100vh; /* Full viewport height */
+  overflow: hidden; /* Prevent body scroll */
+  font-family: "Roboto";
+}
+
+
+/* Left Panel - Form */
+.two-part > div:first-child {
+  height: 100%;
+  overflow-y: auto; /* Independent scroll */
+  padding: 20px;
+  border-right: 1px solid #e0e0e0;
+
+}
+
+/* Content Section */
+
+.content-section{
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  color: white;
+}
+
+.content-section h1{
+    padding:
+     clamp(17px, 4.27vw, 48px) 
+     clamp(17px, 4.27vw, 48px) 
+     clamp(10px, 1.42vw, 16px);
+    font-size: clamp(26px, 4.27vw, 52px) ;
+    font-weight: 900;
+    text-shadow: 2px 2px 2px #000;
+    text-align: center;
+}
+
+.content-section p{
+    padding:
+     0
+     clamp(17px, 4.27vw, 48px) 
+     clamp(10px, 1.42vw, 16px)
+     clamp(17px, 4.27vw, 48px) ;
+    text-align: center;
+     font-size: clamp(16px,2.13vw ,24px);
+    text-shadow: 1px 1px 2px #000;
+
+
+}
+
+.content-section ul{
+    padding: 0
+     clamp(17px, 4.27vw, 48px) 
+     clamp(10px, 1.42vw, 16px)
+     clamp(31px, 8.33vw, 90px);
+}
+
+.content-section ul li{
+     font-size: clamp(16px,2.13vw ,24px);
+     text-shadow: 1px 1px 2px #000;
+  
+}
+
+.template-Picture-container{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: clamp(10px, 2.13vw, 24px); 
+  padding: 0 clamp(17px, 4.27vw, 90px);
+}
+
+
+.template-pic{
+  height: 250px;
+  width: 100%;
+  cursor: pointer;
+  border-radius: 1px;
+  transition: all 0.15s ease;
+}
+
+.template-pic:hover{
+  transform: scale(1.02);
+  box-shadow: 2px 1px 12px black;
+}
+
+
+.btn{
+  padding: 10px 20px;
+  color: white;
+  font-weight: 600;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  margin-right: 5px;
+  margin-bottom: 5px;
+}
+.btn:hover{
+  transform: scale(1.05);
+}
+.left-panel .back-btn{
+
+  background-color: #60a5fa;
+  /* position: fixed; */
+}
+.left-panel .theme-btn{
+  background-color: #a78bfa;
+} 
+
+.left-panel .show-btn{
+  background-color: #34d399;
+}
+
+.left-panel .download-btn{
+  background-color: #190062;
+}
+
+.close-btn{
+  background-color: red;
+  width: 80px;
+}
+
+/* Right Panel - Template Preview */
+.two-part > div:last-child {
+  height: 100%;
+  overflow-y: auto; /* Independent scroll */
+  padding: 20px;
+  background: #eae4e499;
+  
+}
+
+.color-palette{
+  background-color: #eae4e499;
+  padding: 1rem 2rem;
+}
+
+.color-palette .color-options{
+  padding: 10px 0;
+}
+
+@media (max-width: 900px) {
+  .two-part {
+    grid-template-columns: 1fr;
+  }
+  
+  .two-part > div:first-child {
+    width: 100%;
+    border-right: none;
+  }
+}
+
+.cv-handler{
+  position: fixed;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
